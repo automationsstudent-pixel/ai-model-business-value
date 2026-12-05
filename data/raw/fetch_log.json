@@ -1,0 +1,34 @@
+{
+  "snapshot_date": "20261205",
+  "fetched_at_utc": "2026-12-05T16:35:31+00:00",
+  "files": [
+    {
+      "file": "aa_models_free_20261205.csv",
+      "rows": 777,
+      "columns": 31,
+      "tier": "free",
+      "intelligence_index_version": 5
+    },
+    {
+      "file": "arena_text_style_control_full_20261205.csv",
+      "rows": 1171699,
+      "columns": 11
+    },
+    {
+      "file": "arena_text_full_20261205.csv",
+      "rows": 1313289,
+      "columns": 11
+    },
+    {
+      "file": "arena_webdev_full_20261205.csv",
+      "rows": 40062,
+      "columns": 11
+    }
+  ],
+  "warnings": [],
+  "sources": {
+    "lmarena": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+    "artificial_analysis": "https://artificialanalysis.ai/api/v2/language/models/free"
+  },
+  "attribution": "Artificial Analysis (artificialanalysis.ai); LMArena (lmarena.ai)"
+}

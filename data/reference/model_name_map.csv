@@ -1,0 +1,55 @@
+decision,review_note,aa_slug,aa_name,arena_model_name,organization,aa_effort,arena_effort,match_type,arena_votes_overall
+accept,approved by Sharon 5 Dec: Arena has no effort/mode label,qwen3-8-27b-non-reasoning,Qwen3.8 27B (Non-reasoning),Qwen3.8-27B,Alibaba,-,-,exact variant,37444
+accept,approved by Sharon 5 Dec: Arena has no effort/mode label,qwen3-8-max,Qwen3.8 Max (0902),Qwen3.8-Max,Alibaba,-,-,exact variant,41147
+reject,Arena entry undated; may be older than AA's 0813 release,deepseek-v4-pro-non-reasoning,DeepSeek V4 Pro 0813 (Non-reasoning),DeepSeek-V4-Pro,DeepSeek,-,-,exact variant,56644
+accept,"approved by Sharon 5 Dec: Arena = Preview, AA = GA release",gemini-3-1-flash-lite-preview,Gemini 3.1 Flash-Lite,Gemini 3.1 Flash-Lite Preview,Google,-,-,exact variant,63402
+accept,approved by Sharon 5 Dec: Arena has no effort/mode label,gemma-4-26b-a4b,Gemma 4 26B A4B (Reasoning),Gemma 4 26B A4B,Google,-,-,exact variant,6060
+accept,approved by Sharon 5 Dec: Arena has no effort/mode label,gemma-4-31b,Gemma 4 31B (Reasoning),Gemma 4 31B,Google,-,-,exact variant,6118
+accept,"approved by Sharon 5 Dec: same model, adjacent/unlabelled effort level",kimi-k3-1-pro,Kimi K3.1 Pro,Kimi K3.1 Pro (Max),Kimi,-,max,"same model, effort differs",7378
+accept,"approved by Sharon 5 Dec: same model, adjacent/unlabelled effort level",muse-glimmer,Muse Glimmer (High),Muse Glimmer,Meta,high,-,"same model, effort differs",3784
+accept,"approved by Sharon 5 Dec: AA = Preview, Arena = unlabelled",mistral-large-4-preview,Mistral Large 4 Preview,Mistral Large 4,Mistral,-,-,exact variant,10705
+accept,"approved by Sharon 5 Dec: same model, adjacent/unlabelled effort level",gpt-5-6-luna,GPT-5.6 Luna (Max),GPT-5.6 Luna (xHigh),OpenAI,max,xhigh,"same model, effort differs",40411
+accept,"approved by Sharon 5 Dec: same model, adjacent/unlabelled effort level",gpt-5-6-terra,GPT-5.6 Terra (Max),GPT-5.6 Terra (xHigh),OpenAI,max,xhigh,"same model, effort differs",48549
+accept,"approved by Sharon 5 Dec: same model, adjacent/unlabelled effort level",gpt-oss-120b,gpt-oss-120b (High),gpt-oss-120b,OpenAI,high,-,"same model, effort differs",30104
+accept,"approved by Sharon 5 Dec: same model, adjacent/unlabelled effort level",grok-4-6-xhigh,Grok 4.6 (Xhigh),Grok 4.6 (High),SpaceXAI,xhigh,high,"same model, effort differs",34413
+accept,"approved by Sharon 5 Dec: same model, adjacent/unlabelled effort level",inkling-high,Inkling (High),Inkling,Thinking Machines,high,-,"same model, effort differs",55011
+accept,"approved by Sharon 5 Dec: same model, adjacent/unlabelled effort level",glm-5-3-flash,GLM-5.3-Flash (Max),GLM-5.3-Flash,Z AI,max,-,"same model, effort differs",57426
+reject,different checkpoints (Arena 0910 vs AA 1017),deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017 (Max),DeepSeek-V4.1-Flash-20260910 (Max),DeepSeek,max,max,exact variant,13471
+reject,effort gap too large (Arena Max vs AA Low),kimi-k3-low,Kimi K3 (Low),Kimi K3 (Max),Kimi,low,max,"same model, effort differs",45111
+accept,exact name and effort,claude-fable-5-1,"Claude Fable 5.1 (Max, Default Fallback)",Claude Fable 5.1 (Max),Anthropic,max,max,exact variant,22920
+accept,exact name and effort,claude-fable-5-2,"Claude Fable 5.2 (Max, Default Fallback)",Claude Fable 5.2 (Max),Anthropic,max,max,exact variant,5842
+accept,exact name and effort,claude-haiku-5-5-high,Claude Haiku 5.5 (High),Claude Haiku 5.5 (High),Anthropic,high,high,exact variant,18415
+accept,exact name and effort,claude-opus-5,Claude Opus 5 (Max),Claude Opus 5 (Max),Anthropic,max,max,exact variant,35495
+accept,exact name and effort,claude-opus-5-5-high,"Claude Opus 5.5 (High, Default Fallback)",Claude Opus 5.5 (High),Anthropic,high,high,exact variant,18959
+accept,exact name and effort,claude-sonnet-5-5-xhigh,"Claude Sonnet 5.5 (Xhigh, Default Fallback)",Claude Sonnet 5.5 (xHigh),Anthropic,xhigh,xhigh,exact variant,17616
+accept,exact name and effort,deepseek-v4-pro-high,DeepSeek V4 Pro 0813 (High),"DeepSeek-V4-Pro (High, 20260813)",DeepSeek,high,high,exact variant,54019
+accept,exact name and effort,gemini-3-5-flash-lite,Gemini 3.5 Flash-Lite,Gemini 3.5 Flash-Lite,Google,-,-,exact variant,34934
+accept,exact name and effort,gemini-3-8-flash,Gemini 3.8 Flash (High),Gemini 3.8 Flash (High),Google,high,high,exact variant,76031
+accept,exact name and effort,gemini-4-argon,Gemini 4 Argon (High),Gemini 4 Argon (High),Google,high,high,exact variant,28856
+accept,exact name and effort,gemini-4-carbon,Gemini 4 Carbon (High),Gemini 4 Carbon (High),Google,high,high,exact variant,4255
+accept,exact name and effort,gemini-4-hydrogen-high,Gemini 4 Hydrogen (High),Gemini 4 Hydrogen (High),Google,high,high,exact variant,4737
+accept,exact name and effort,gemini-4-neon-high,Gemini 4 Neon (High),Gemini 4 Neon (High),Google,high,high,exact variant,5611
+accept,exact name and effort,muse-spark-1-3,Muse Spark 1.3 (Max),Muse Spark 1.3 (Max),Meta,max,max,exact variant,31093
+accept,exact name and effort,muse-wonder,Muse Wonder (Max),Muse Wonder (Max),Meta,max,max,exact variant,17102
+accept,exact name and effort,minimax-m3,MiniMax-M3,MiniMax-M3,MiniMax,-,-,exact variant,77768
+accept,exact name and effort,mistral-medium-3-5,Mistral Medium 3.5,Mistral Medium 3.5,Mistral,-,-,exact variant,11621
+accept,exact name and effort,nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B (Reasoning),NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4),NVIDIA,-,-,exact variant,11354
+accept,exact name and effort,nemotron-3-5-lightning,Nemotron 3.5 Lightning,NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4),NVIDIA,-,-,exact variant,25011
+accept,exact name and effort,nemotron-3-5-super-vl,Nemotron 3.5 Super VL,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),NVIDIA,-,-,exact variant,4036
+accept,exact name and effort,gpt-6-astra,GPT-6 Astra (Max),GPT-6 Astra (Max),OpenAI,max,max,exact variant,21568
+accept,exact name and effort,gpt-6-luna,GPT-6 Luna (Max),GPT-6 Luna (Max),OpenAI,max,max,exact variant,120692
+accept,exact name and effort,gpt-6-sol,GPT-6 Sol (Max),GPT-6 Sol (Max),OpenAI,max,max,exact variant,23792
+accept,exact name and effort,gpt-6-1-sol,GPT-6.1 Sol (Max),GPT-6.1 Sol (Max),OpenAI,max,max,exact variant,16525
+accept,exact name and effort,gpt-6-1-terra,GPT-6.1 Terra (Max),GPT-6.1 Terra (Max),OpenAI,max,max,exact variant,9100
+accept,exact name and effort,gpt-6-2-astra,GPT-6.2 Astra (Max),GPT-6.2 Astra (Max),OpenAI,max,max,exact variant,5268
+accept,exact name and effort,gpt-6-2-sol,GPT-6.2 Sol (Max),GPT-6.2 Sol (Max),OpenAI,max,max,exact variant,5526
+accept,exact name and effort,reflection-beam,Beam 1.0,Beam 1.0 501B A23B,Reflection,-,-,exact variant,3989
+accept,exact name and effort,grok-4-7,Grok 4.7 (Xhigh),Grok 4.7 (xHigh),SpaceXAI,xhigh,xhigh,exact variant,26362
+accept,exact name and effort,step-5-preview,Step 5 Preview,Step 5 Preview,StepFun,-,-,exact variant,12270
+accept,exact name and effort,inkling-2-mini,Inkling 2 Mini,Inkling 2 Mini,Thinking Machines,-,-,exact variant,1793
+accept,exact name and effort,inkling-2-small,Inkling 2 Small,Inkling 2 Small,Thinking Machines,-,-,exact variant,2682
+accept,exact name and effort,inkling-small,Inkling Small,Inkling-Small,Thinking Machines,-,-,exact variant,37427
+accept,exact name and effort,solar-pro4,Solar Pro 4,Solar Pro 4,Upstage,-,-,exact variant,26958
+accept,exact name and effort,mimo-v2-6-flash,MiMo-V2.6-Flash,MiMo-V2.6-Flash,Xiaomi,-,-,exact variant,30312
+accept,exact name and effort,mimo-v2-6-pro,MiMo-V2.6-Pro,MiMo-V2.6-Pro,Xiaomi,-,-,exact variant,4047
+accept,exact name and effort,glm-5-3,GLM-5.3 (Max),GLM-5.3 (Max),Z AI,max,max,exact variant,35486

@@ -1,0 +1,5 @@
+persona_id,persona,quality_signal_1,quality_signal_2,w_quality,w_reliability,w_speed,w_cost
+finance_fintech,Finance and FinTech operations,aa:evaluations__artificial_analysis_finance_and_accounting_index,arena:industry_business_and_management_and_financial_operations,0.5,0.2,0.1,0.2
+healthcare,Healthcare operations,aa:evaluations__artificial_analysis_healthcare_and_medical_index,arena:industry_medicine_and_healthcare,0.55,0.25,0.05,0.15
+software,Software and product team,arena:coding,arena:industry_software_and_it_services,0.55,0.1,0.2,0.15
+baseline,General business baseline,aa:evaluations__artificial_analysis_intelligence_index,arena:overall,0.3,0.1,0.25,0.35
