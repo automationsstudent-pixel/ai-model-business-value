@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Python
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Course submission archive
+*.zip
+
+# Large raw downloads (kept locally; the repo ships the trimmed extract)
+data/raw/arena_text_full_*.csv
+data/raw/arena_text_style_control_full_*.csv
+data/raw/arena_webdev_full_*.csv
+
+# SQLite database (rebuilt by the notebook)
+data/*.db

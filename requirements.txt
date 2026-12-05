@@ -1,0 +1,18 @@
+# Python 3.13 — install with:  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Analysis
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Data fetching (scripts/fetch_data.py only)
+requests==2.34.2
+python-dotenv==1.2.4
+datasets==5.2.0
+pyarrow==26.0.1
+
+# Notebook kernel and code-quality checks
+ipykernel==7.4.0
+nbqa==1.10.0
+flake8==7.5.0
