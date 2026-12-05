@@ -1,0 +1,13 @@
+user type,pick,model,licence,value score,quality (0-1),cost per task ($),response time (s)
+Finance and FinTech operations,Best value,Gemini 4 Argon (High),Proprietary,73.4,0.92,7.06,53
+Finance and FinTech operations,Premium,Gemini 4 Carbon (High),Proprietary,65.1,0.98,7.76,138
+Finance and FinTech operations,Budget,GLM-5.3-Flash (Max),Open weights,70.8,0.65,0.58,41
+Healthcare operations,Best value,Gemini 4 Argon (High),Proprietary,73.7,0.88,7.06,53
+Healthcare operations,Premium,Claude Fable 5.2 (Max),Proprietary,57.3,0.92,26.54,141
+Healthcare operations,Budget,GLM-5.3-Flash (Max),Open weights,71.3,0.65,0.58,41
+Software and product team,Best value,MiMo-V2.6-Pro,Open weights,75.9,0.86,0.26,42
+Software and product team,Premium,Gemini 4 Carbon (High),Proprietary,68.2,1.0,7.76,138
+Software and product team,Budget,MiMo-V2.6-Pro,Open weights,75.9,0.86,0.26,42
+General business baseline,Best value,Gemini 3.1 Flash-Lite,Proprietary,74.3,0.25,0.21,6
+General business baseline,Premium,Gemini 4 Carbon (High),Proprietary,47.9,0.96,7.76,138
+General business baseline,Budget,Gemini 3.1 Flash-Lite,Proprietary,74.3,0.25,0.21,6
